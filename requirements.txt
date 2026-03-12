@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+detoxify
+profanity-filter
+langdetect
+pydantic
+torch
